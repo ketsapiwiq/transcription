@@ -1,0 +1,21 @@
+# Secrets, local state, model weights, recordings, and generated artifacts
+.env
+.env.*
+!.env.example
+**/__pycache__/
+**/*.py[cod]
+**/.pytest_cache/
+**/.mypy_cache/
+**/node_modules/
+**/test-results/
+**/playwright-report/
+**/*.wav
+**/*.mp3
+**/*.flac
+**/*.m4a
+**/hf-cache/
+
+# The backend is tracked as the sole Git submodule. Do not add any other
+# nested repositories or Git links.
+# Local research clones only; never part of the product repository.
+/references/
