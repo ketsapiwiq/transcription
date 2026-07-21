@@ -4,7 +4,7 @@ A two-repository local transcription application:
 
 - **This repository** contains the conference-subtitle frontend, browser tests,
   and `docker-compose.yml` orchestration.
-- **`backend/parakeet-realtime/`** is the sole Git submodule. It contains the
+- **`backend/parakeet-realtime/`** is a Git submodule: **<https://github.com/ketsapiwiq/parakeet-realtime-api>**. It contains the
   CPU-native NeMo/Parakeet backend and its OpenAI Realtime-shaped WebSocket API.
 - **`references/`** holds ignored, local research clones only. They are not
   product source and are never committed.
@@ -12,7 +12,7 @@ A two-repository local transcription application:
 ## Run
 
 ```bash
-git clone --recurse-submodules <frontend-repository-url>
+git clone --recurse-submodules https://github.com/ketsapiwiq/transcription
 docker compose up --build
 ```
 
